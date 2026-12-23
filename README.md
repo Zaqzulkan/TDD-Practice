@@ -11,4 +11,9 @@ Write the test first, then the code, then find out the test was right. This is J
 
 Unfinished, and the tests are not shy about it. The test file imports `functions.js` while the file is called `function.js`, the Babel config has a dash where it needs a dot, and two functions forgot to return anything. In other words, the tests did their job. I did not.
 
-Part of [The Odin Project](https://www.theodinproject.com/), archived as a reminder to run things before committing them.
+## What I practiced
+
+- Writing the test before the function
+- Setting up Jest with Babel, almost
+
+Part of [The Odin Project](https://www.theodinproject.com/). I keep it as a reminder to run things before committing them.
